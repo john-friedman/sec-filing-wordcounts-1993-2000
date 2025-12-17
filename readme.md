@@ -1,10 +1,10 @@
 # SEC Filing Wordcounts 1993-2000
 
-Word counts extracted from text, pdf, and html files within the SEC corpus from 1993 to 2000, inclusive. [Article]()
+Word counts extracted from text, pdf, and html files within the SEC corpus from 1993 to 2000, inclusive. [Article](https://medium.com/@jgfriedman99/sec-filing-wordcounts-1993-2000-76930755c750)
 
 lookup/
-    - accession: accession (int) to id (int) lookup
-    - term_lookup: term (string) to id (int) lookup
+- accession: accession (int) to id (int) lookup
+- term_lookup: term (string) to id (int) lookup
 
 word_count_splits_orc/
  - term_id
